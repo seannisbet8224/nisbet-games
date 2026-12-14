@@ -1,0 +1,13 @@
+# app-ads.txt for Nisbet Games
+#
+# PLACEHOLDER: not valid yet. Do not rely on this file until the line below is filled in.
+#
+# When an AdMob account exists, AdMob shows the publisher line for this developer
+# (AdMob > Apps > app-ads.txt). It looks like:
+#   google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Replace the commented example below with that exact line, without the leading "# ".
+#
+# This file must be served at the ROOT of the developer website shown on the
+# Google Play store listing (for example https://<nisbet-games-domain>/app-ads.txt).
+#
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
